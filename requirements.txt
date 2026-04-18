@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+langchain
+langchain-community
+langchain-aws
+boto3
+fastapi
+uvicorn
+python-dotenv
+joblib

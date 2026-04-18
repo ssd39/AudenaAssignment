@@ -1,0 +1,23 @@
+{
+  "intent": {
+    "best_model": "svm",
+    "model_path": "models/intent_svm.joblib",
+    "f1_score": 0.9951
+  },
+  "urgency": {
+    "best_model": "svm",
+    "model_path": "models/urgency_svm.joblib",
+    "f1_score": 0.7193
+  },
+  "conversation_outcome": {
+    "best_model": "svm",
+    "model_path": "models/conversation_outcome_svm.joblib",
+    "f1_score": 0.7333
+  },
+  "human_followup_needed": {
+    "best_model": "logistic_regression",
+    "model_path": "models/human_followup_needed_logistic_regression.joblib",
+    "f1_score": 0.8267
+  },
+  "_vectorizer_path": "models/tfidf_vectorizer.joblib"
+}
