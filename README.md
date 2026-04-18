@@ -102,5 +102,3 @@ Here as i mentioned above i downloaded that dataset in dataset folder. now this 
 - now if dont want to worry about like inference scaling then using service like aws segamker for inference or basically creating auto scalable gpu/cpu server cluster for inference
 - here i mentioned to use svm/logisitc regression but as per required perfection, latency using different model for different feature in the system
 - Attaching human feedback mechanisam in UI/UX or background service which keep evaluate the predictions to monitor the health/performance of model 
-
-# AudenaAssignment
